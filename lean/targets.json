@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-153119-F298-NewmanSigningConjectureForUnrestrictedPartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9cdb6ef4f0558b9c332b32bf36463eedae0a6b5d124ae62a5a9eb56b9a43159f",
+      "source": {
+        "revision": "86f8a7dca95738b9f85e2d1468e444cd67e3e3d3",
+        "path": "README.md",
+        "sha256": "cb47a537e16c0e57fb718f9ebbd0a16b3e27ad2e4b5fb107cd62237c3afe7836",
+        "authors": [
+          "David S. Newman"
+        ],
+        "locator": "Open Problem Garden, node 37222, Problem, final sentence",
+        "prior_credit": "David S. Newman proposed the conjecture and reported a finite computer search in Open Problem Garden."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. There exists a single signing $s$ such that $a_s(n)\\in\\{-1,0,1\\}$ for every integer $n\\ge0$.",
+          "title": "Newman’s signing conjecture for unrestricted partitions",
+          "value": "One choice must control infinitely many overlapping sums. The parity invariant forces the zero positions, leaving the signs of the odd coefficients to be determined."
+        },
+        "zh": {
+          "statement": "设 $s(i,j)$ 各取 $1$ 或 $-1$，记 $a_s(n)$ 为 $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$ 中 $x^n$ 的系数。存在一组固定的符号 $s$，使所有整数 $n\\ge0$ 都满足 $a_s(n)\\in\\{-1,0,1\\}$。",
+          "title": "Newman 的普通分拆符号猜想",
+          "value": "同一组符号要同时控制无穷多个相互关联的和。奇偶性决定了零系数的位置，奇数系数还须控制到绝对值为一。"
+        }
+      }
+    }
+  }
 }

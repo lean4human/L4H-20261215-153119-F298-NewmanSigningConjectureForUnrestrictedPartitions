@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The degree zero coefficient is one for all sign tables. The numerical evidence through approximately degree one hundred ten imposes no degree cutoff.",
+      "clause": "product",
+      "conclusion": "The weighted unrestricted-partition series has one factor for every positive part size and a term for every positive multiplicity.",
+      "definitions": "The coefficient is that of the weighted unrestricted-partition series, with one independent sign for each positive part size and multiplicity.",
+      "dependencies": "Mathlib's weighted partition generating function identifies the formal infinite product with finite coefficient expressions at each degree.",
+      "hypotheses": "Each monomial in each factor carries exactly one of the two signs. The fixed constant term of each factor is one.",
+      "nonvacuity": "Every sign table gives a well-defined series. Known finite examples satisfy initial segments and leave the simultaneous all-degree requirement open.",
+      "quantifiers": "One infinite sign table must work simultaneously for every nonnegative degree. A separate choice of signs for each coefficient is insufficient.",
+      "scope_and_credit": "The concluding sentence explicitly calls this a conjecture. Euler's product for distinct parts appearing in a separate reader comment has a different indexing domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The degree zero coefficient is one for all sign tables. The numerical evidence through approximately degree one hundred ten imposes no degree cutoff.",
+      "clause": "sign",
+      "conclusion": "A Boolean sign table supplies exactly the two allowed coefficients at every positive pair. There are no arbitrary integer factor coefficients.",
+      "definitions": "The coefficient is that of the weighted unrestricted-partition series, with one independent sign for each positive part size and multiplicity.",
+      "dependencies": "Mathlib's weighted partition generating function identifies the formal infinite product with finite coefficient expressions at each degree.",
+      "hypotheses": "Each monomial in each factor carries exactly one of the two signs. The fixed constant term of each factor is one.",
+      "nonvacuity": "Every sign table gives a well-defined series. Known finite examples satisfy initial segments and leave the simultaneous all-degree requirement open.",
+      "quantifiers": "One infinite sign table must work simultaneously for every nonnegative degree. A separate choice of signs for each coefficient is insufficient.",
+      "scope_and_credit": "The concluding sentence explicitly calls this a conjecture. Euler's product for distinct parts appearing in a separate reader comment has a different indexing domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The degree zero coefficient is one for all sign tables. The numerical evidence through approximately degree one hundred ten imposes no degree cutoff.",
+      "clause": "global",
+      "conclusion": "The existential sign table precedes the universal degree. This ordering requires the same signing to work at every degree.",
+      "definitions": "The coefficient is that of the weighted unrestricted-partition series, with one independent sign for each positive part size and multiplicity.",
+      "dependencies": "Mathlib's weighted partition generating function identifies the formal infinite product with finite coefficient expressions at each degree.",
+      "hypotheses": "Each monomial in each factor carries exactly one of the two signs. The fixed constant term of each factor is one.",
+      "nonvacuity": "Every sign table gives a well-defined series. Known finite examples satisfy initial segments and leave the simultaneous all-degree requirement open.",
+      "quantifiers": "One infinite sign table must work simultaneously for every nonnegative degree. A separate choice of signs for each coefficient is insufficient.",
+      "scope_and_credit": "The concluding sentence explicitly calls this a conjecture. Euler's product for distinct parts appearing in a separate reader comment has a different indexing domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The degree zero coefficient is one for all sign tables. The numerical evidence through approximately degree one hundred ten imposes no degree cutoff.",
+      "clause": "range",
+      "conclusion": "The disjunction lists exactly the three allowed signed coefficient values, with no restrictions on which value a degree may attain.",
+      "definitions": "The coefficient is that of the weighted unrestricted-partition series, with one independent sign for each positive part size and multiplicity.",
+      "dependencies": "Mathlib's weighted partition generating function identifies the formal infinite product with finite coefficient expressions at each degree.",
+      "hypotheses": "Each monomial in each factor carries exactly one of the two signs. The fixed constant term of each factor is one.",
+      "nonvacuity": "Every sign table gives a well-defined series. Known finite examples satisfy initial segments and leave the simultaneous all-degree requirement open.",
+      "quantifiers": "One infinite sign table must work simultaneously for every nonnegative degree. A separate choice of signs for each coefficient is insufficient.",
+      "scope_and_credit": "The concluding sentence explicitly calls this a conjecture. Euler's product for distinct parts appearing in a separate reader comment has a different indexing domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b29ee83185b3696553228c4b8944f7be780378a56540c0e4ded93b1f8e2c2478",
+  "repository": "lean4human/L4H-20261215-153119-F298-NewmanSigningConjectureForUnrestrictedPartitions",
+  "reviewer_operation": "site-review-N1e4p_dQxvouegPVCkV9fyRF6CVplidgEl7lwvJd-aA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The last sentence of the archived Problem asks for one choice of the sign table that makes every coefficient equal to minus one, zero or one. The Lean statement binds the whole sign table ahead of its universal degree argument. The source's approximate finite computational evidence has a different scope and does not settle this universal bound.",
+  "source_digest": "cb47a537e16c0e57fb718f9ebbd0a16b3e27ad2e4b5fb107cd62237c3afe7836",
+  "target_id": "proposition"
+}

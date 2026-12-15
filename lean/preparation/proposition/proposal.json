@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "(1+x+x^2+...)(1+x^2+x^4+...)(1+x^3+x^6+...)...",
+      "id": "product",
+      "lean_fragment": "(Nat.Partition.genFun (gardenWeight37222 negative)).coeff n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "change some of the plus signs to minus signs",
+      "id": "sign",
+      "lean_fragment": "if negative i j then -1 else 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the signs may be chosen",
+      "id": "global",
+      "lean_fragment": "∃ negative : ℕ → ℕ → Bool, ∀ n : ℕ,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all the coefficients of the series are either 1, -1, or zero",
+      "id": "range",
+      "lean_fragment": "gardenCoeff37222 negative n = 1 ∨\n    gardenCoeff37222 negative n = -1 ∨\n    gardenCoeff37222 negative n = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-86f8a7dca95738b9f85e2d1468e444cd67e3e3d3",
+  "reading": {
+    "en": {
+      "contribution": "One choice must control infinitely many overlapping sums. The parity invariant forces the zero positions, leaving the signs of the odd coefficients to be determined.",
+      "credit": "David S. Newman proposed the conjecture and reported a finite computer search in Open Problem Garden.",
+      "motivation": "A sign chosen for one multiplicity affects every larger partition in which that multiplicity occurs.",
+      "statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. There exists a single signing $s$ such that $a_s(n)\\in\\{-1,0,1\\}$ for every integer $n\\ge0$.",
+      "title": "Newman’s signing conjecture for unrestricted partitions"
+    },
+    "zh": {
+      "contribution": "同一组符号要同时控制无穷多个相互关联的和。奇偶性决定了零系数的位置，奇数系数还须控制到绝对值为一。",
+      "credit": "David S. Newman 在 Open Problem Garden 提出猜想并报告有限计算。",
+      "motivation": "给某个部件的某个重数选定符号后，所有含有这个重数的较大分拆都会受影响。",
+      "statement": "设 $s(i,j)$ 各取 $1$ 或 $-1$，记 $a_s(n)$ 为 $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$ 中 $x^n$ 的系数。存在一组固定的符号 $s$，使所有整数 $n\\ge0$ 都满足 $a_s(n)\\in\\{-1,0,1\\}$。",
+      "title": "Newman 的普通分拆符号猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-153119-F298-NewmanSigningConjectureForUnrestrictedPartitions",
+  "review_scope": {
+    "boundary_cases": "At degree zero the empty partition contributes the empty product one. A part not used contributes one. There is no sign choice for a constant term.",
+    "correspondence": {
+      "conclusion": "Each integer coefficient must equal one, minus one or zero.",
+      "correspondence": "The total exponent is the size of the partition. Conversely the exponents selected from the factors recover all multiplicities uniquely. Thus the partition sum computes each coefficient even for a completely irregular signing.",
+      "definitions": "A partition chooses a multiplicity for every part size. Selecting the corresponding term from each factor gives one monomial. Its weight uses one sign per distinct size, at the full multiplicity.",
+      "hypotheses": "Each Boolean entry selects exactly one of the two integer signs. The values on unused indices can be extended arbitrarily.",
+      "reviewer": "site-review-N1e4p_dQxvouegPVCkV9fyRF6CVplidgEl7lwvJd-aA",
+      "scope": "The existential quantifier on the entire sign table precedes the universal degree quantifier. The finite experiment in the discussion is a restriction.",
+      "source_statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. There exists a single signing $s$ such that $a_s(n)\\in\\{-1,0,1\\}$ for every integer $n\\ge0$."
+    },
+    "dependencies": "Nat.Partition.coeff_genFun sums the product of weights over the support of each multiplicity function. Nat.Partition.hasProd_genFun identifies this series with the product of the signed factors.",
+    "domains": "Part size and positive multiplicity are independent natural indices. The sign function is defined on all pairs. Only pairs with both indices positive contribute.",
+    "nonvacuity": "The constant positive choice gives the ordinary partition series. Its coefficient of degree two is two. The two partitions of two can instead be given opposite weights by changing the term of degree two in the first factor.",
+    "preparer": "site-publication-86f8a7dca95738b9f85e2d1468e444cd67e3e3d3",
+    "reviewer": "site-review-N1e4p_dQxvouegPVCkV9fyRF6CVplidgEl7lwvJd-aA",
+    "source_sha256": "cb47a537e16c0e57fb718f9ebbd0a16b3e27ad2e4b5fb107cd62237c3afe7836",
+    "target_digest": "9cdb6ef4f0558b9c332b32bf36463eedae0a6b5d124ae62a5a9eb56b9a43159f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David S. Newman"
+    ],
+    "locator": "Open Problem Garden, node 37222, Problem, final sentence",
+    "path": "README.md",
+    "prior_credit": "David S. Newman proposed the conjecture and reported a finite computer search in Open Problem Garden.",
+    "revision": "86f8a7dca95738b9f85e2d1468e444cd67e3e3d3",
+    "sha256": "cb47a537e16c0e57fb718f9ebbd0a16b3e27ad2e4b5fb107cd62237c3afe7836"
+  },
+  "source_digest": "cb47a537e16c0e57fb718f9ebbd0a16b3e27ad2e4b5fb107cd62237c3afe7836",
+  "sources": {
+    "README.md": {
+      "sha256": "cb47a537e16c0e57fb718f9ebbd0a16b3e27ad2e4b5fb107cd62237c3afe7836"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.Enumerative.Partition.GenFun\n\ndef gardenWeight37222 (negative : ℕ → ℕ → Bool) (i j : ℕ) : ℤ :=\n  if negative i j then -1 else 1\n\nnoncomputable def gardenCoeff37222 (negative : ℕ → ℕ → Bool) (n : ℕ) : ℤ :=\n  (Nat.Partition.genFun (gardenWeight37222 negative)).coeff n\n\ndef wishpool_target_prop : Prop :=\n  ∃ negative : ℕ → ℕ → Bool, ∀ n : ℕ,\n    gardenCoeff37222 negative n = 1 ∨\n    gardenCoeff37222 negative n = -1 ∨\n    gardenCoeff37222 negative n = 0\n",
+    "state": "preparing",
+    "target_digest": "9cdb6ef4f0558b9c332b32bf36463eedae0a6b5d124ae62a5a9eb56b9a43159f"
+  },
+  "target_id": "proposition"
+}
